@@ -2,50 +2,50 @@
 
 ## Project Overview
 
-This project uses Microsoft Excel to analyse annual store data and present information that can support sales and business-performance review.
+This repository contains an Excel workbook for annual store data analysis. The project is intended to demonstrate how spreadsheet tools can be used to organise business data, examine performance and communicate findings.
 
 ## Objective
 
-Organise and analyse store data, summarise relevant performance indicators, identify patterns, and communicate findings through spreadsheet-based reports and visualisations.
+Use the supplied workbook to explore store performance, identify useful patterns and present findings in a clear, structured format.
 
-## Tools
+## Tool
 
 - Microsoft Excel
-- Formulas, PivotTables and charts (where implemented in the workbook)
 
 ## Repository Contents
 
-- `Store Annual Data Analysis in excel.xlsx` — analysis workbook
-- `README.md` — project documentation
+- `Store Annual Data Analysis in excel.xlsx` — project workbook.
+- `README.md` — project overview and usage notes.
 
-## Analysis Workflow
+## Suggested Analysis Workflow
 
-1. Review the source data and understand the available fields.
-2. Check data types, missing values, duplicates and inconsistent entries.
-3. Clean and organise the data before analysis.
-4. Use suitable formulas, PivotTables and charts.
-5. Summarise the main findings in a dashboard or report sheet.
+1. Open the workbook and identify the source data, fields and reporting period.
+2. Review data types, blank cells, duplicate records and inconsistent values.
+3. Understand the calculations and formulas used in the workbook.
+4. Review any summaries, PivotTables, charts or dashboard elements that are present.
+5. Validate key totals against the source data.
+6. Summarise the most useful findings in plain language.
 
-## Business Questions to Explore
+## Questions to Consider
 
-- How does sales performance change over the reporting period?
-- Which categories or segments contribute most to sales?
-- Which products or groups may need attention?
-- What patterns can be identified across customers or regions, if those fields are available?
+- How does store performance change over the reporting period?
+- Which available categories, products or segments contribute most to sales?
+- Are there noticeable patterns across the available time periods?
+- Which metrics would help a manager monitor performance?
+
+The answers should be based on the fields and calculations actually present in the workbook.
 
 ## How to Use
 
-1. Download the workbook from this repository.
+1. Download `Store Annual Data Analysis in excel.xlsx`.
 2. Open it in Microsoft Excel.
-3. Review the source-data, analysis and dashboard sheets.
-4. Refresh PivotTables or connections if the workbook uses them.
+3. Review the workbook's worksheets and calculations.
+4. Check the source data before interpreting any summary or chart.
+5. Refresh PivotTables or external connections only if the workbook uses them.
 
-## Recommended Portfolio Enhancements
+## Documentation Note
 
-- Add a dashboard screenshot to this repository.
-- Document the formulas, PivotTable fields and KPIs used.
-- Include three to five quantified insights after validating them against the workbook.
-- Add the reporting period and a short data dictionary.
+This README does not publish numerical KPIs or business conclusions because those values should first be checked directly against the workbook. Add verified metrics, screenshots and a short explanation of the calculations when the workbook has been reviewed.
 
 ---
-*Specific KPIs and findings are intentionally not stated here until the workbook contents and calculations have been checked.*
+*Portfolio focus: Microsoft Excel, spreadsheet analysis, business reporting and data interpretation.*
